@@ -78,7 +78,7 @@ Detailed documentation is available in each skill's `SKILL.md` file.
 
 ## 🔗 Connect
 
-- **Homepage:** [dante-datalab.com](https://dante-datalab.com)
+- **Homepage:** [dante-labs.com](https://dante-labs.com)
 - **YouTube:** [@dante-labs](https://youtube.com/@dante-labs)
 - **Email:** [datapod.k@gmail.com](mailto:datapod.k@gmail.com)
 - **Discord:** [Dante Labs Community](https://discord.com/invite/rXyy5e9ujs)
@@ -99,4 +99,4 @@ MIT License - See individual skill directories for details.
 
 ---
 
-Built with ❤️ by [Dante Labs](https://dante-datalab.com)
+Built with ❤️ by [Dante Labs](https://dante-labs.com)
